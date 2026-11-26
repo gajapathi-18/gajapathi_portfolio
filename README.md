@@ -19,9 +19,7 @@ and Framer Motion.
 - TypeScript
 - Vite
 - Tailwind CSS
-- Three.js
 - React Three Fiber
-- Drei
 - Framer Motion
 
 ## Run locally
